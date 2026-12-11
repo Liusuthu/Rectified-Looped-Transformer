@@ -1,0 +1,38 @@
+{
+  "model": {
+    "feedback": "rlt",
+    "num_loops": 8,
+    "n_layer": 3,
+    "n_head": 32,
+    "n_embd": 2048,
+    "intermediate_dim": 5120,
+    "block_size": 1024,
+    "vocab_size": 50304,
+    "bias": false,
+    "dropout": 0,
+    "rms_norm_eps": 1.1920928955078125e-7,
+    "ce_chunk_size": 2048,
+    "checkpoint_ce": true
+  },
+  "training": {
+    "max_steps": 14000,
+    "global_batch_size": 480,
+    "batch_size": 6,
+    "learning_rate": 0.0006,
+    "min_lr": 0.00006,
+    "warmup_steps": 4000,
+    "decay_steps": 14000,
+    "weight_decay": 0.2,
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "grad_clip": 1,
+    "dtype": "bfloat16",
+    "seed": 3407,
+    "data_seed": 1337,
+    "val_seed": 20260929,
+    "eval_samples": 1200,
+    "eval_interval": 500,
+    "log_interval": 10,
+    "num_workers": 0
+  }
+}

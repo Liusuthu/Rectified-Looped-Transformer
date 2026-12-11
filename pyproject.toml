@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rectified-looped-transformer"
+version = "0.1.0"
+description = "Train and evaluate Rectified Looped Transformer and its direct-feedback baseline."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = [
+    "torch>=2.6",
+    "numpy>=1.24",
+    "tiktoken>=0.7",
+    "tokenizers>=0.19",
+    "huggingface-hub>=0.26",
+    "safetensors>=0.4",
+    "pyarrow>=14",
+    "filelock>=3",
+]
+
+[tool.setuptools]
+packages = ["rlt"]
