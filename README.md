@@ -10,6 +10,8 @@
   <a href="https://huggingface.co/collections/Liusuthu/rectified-looped-transformer-rlt"><strong>🤗 Models</strong></a>
 </p>
 
+https://github.com/user-attachments/assets/b0e5412b-0638-48ff-8f15-f010070064d9
+
 Rectified Looped Transformer (RLT) changes how a shared Transformer block feeds its output back into the next loop. With `r` loops remaining, RLT moves `1/r` of the way from the current state toward the block output. Standard Looped Transformer (SLT) feeds the block output directly into the next loop. Both models use the same architecture and training objective.
 
 <p align="center">
